@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research Agent</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="hero">
+      <h1>🔎 Research Agent</h1>
+      <p>An autonomous AI research assistant &mdash; planning, tool-calling, memory &amp; reasoning, built on FastAPI and the OpenAI Responses API.</p>
+    </header>
+
+    <div class="tabs">
+      <button class="tab-btn" data-tab="research">Research Topics</button>
+      <button class="tab-btn" data-tab="compare">Compare Information</button>
+      <button class="tab-btn" data-tab="report">Generate Reports</button>
+      <button class="tab-btn" data-tab="summarize">Summarize Articles</button>
+      <button class="tab-btn" data-tab="extract">Extract Key Findings</button>
+      <button class="tab-btn" data-tab="plan">Create Action Plans</button>
+      <button class="tab-btn" data-tab="references">Generate References</button>
+      <button class="tab-btn" data-tab="pdf">Upload PDF</button>
+    </div>
+
+    <section id="panel-research" class="panel">
+      <label for="research-topic">Topic to research</label>
+      <textarea id="research-topic" placeholder="e.g. The current state of solid-state EV batteries"></textarea>
+      <button class="primary" id="research-btn">Research</button>
+      <div class="result" id="research-result"></div>
+    </section>
+
+    <section id="panel-compare" class="panel">
+      <label for="compare-a">Item A</label>
+      <input type="text" id="compare-a" placeholder="e.g. PostgreSQL" />
+      <label for="compare-b">Item B</label>
+      <input type="text" id="compare-b" placeholder="e.g. MongoDB" />
+      <label for="compare-criteria">Criteria (comma separated, optional)</label>
+      <input type="text" id="compare-criteria" placeholder="e.g. scalability, consistency, cost" />
+      <button class="primary" id="compare-btn">Compare</button>
+      <div class="result" id="compare-result"></div>
+    </section>
+
+    <section id="panel-report" class="panel">
+      <label for="report-topic">Report topic</label>
+      <textarea id="report-topic" placeholder="e.g. Impact of remote work on commercial real estate"></textarea>
+      <button class="primary" id="report-btn">Generate Report</button>
+      <div class="result" id="report-result"></div>
+    </section>
+
+    <section id="panel-summarize" class="panel">
+      <label for="summarize-text">Article text</label>
+      <textarea id="summarize-text" placeholder="Paste article text here..."></textarea>
+      <button class="primary" id="summarize-btn">Summarize</button>
+      <div class="result" id="summarize-result"></div>
+    </section>
+
+    <section id="panel-extract" class="panel">
+      <label for="extract-text">Text to analyze</label>
+      <textarea id="extract-text" placeholder="Paste text to extract key findings from..."></textarea>
+      <button class="primary" id="extract-btn">Extract Findings</button>
+      <div class="result" id="extract-result"></div>
+    </section>
+
+    <section id="panel-plan" class="panel">
+      <label for="plan-objective">Objective</label>
+      <textarea id="plan-objective" placeholder="e.g. Launch a beta version of our mobile app in 6 weeks"></textarea>
+      <button class="primary" id="plan-btn">Create Action Plan</button>
+      <div class="result" id="plan-result"></div>
+    </section>
+
+    <section id="panel-references" class="panel">
+      <label for="references-topic">Topic</label>
+      <textarea id="references-topic" placeholder="e.g. Advances in quantum error correction"></textarea>
+      <button class="primary" id="references-btn">Generate References</button>
+      <div class="result" id="references-result"></div>
+    </section>
+
+    <section id="panel-pdf" class="panel">
+      <label for="pdf-file">Upload a PDF</label>
+      <input type="file" id="pdf-file" accept="application/pdf" />
+      <button class="primary" id="pdf-btn">Upload &amp; Extract</button>
+      <div class="result" id="pdf-result"></div>
+    </section>
+
+    <footer>Research Agent v1.0.0 &middot; FastAPI + OpenAI Responses API</footer>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

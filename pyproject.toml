@@ -1,0 +1,16 @@
+[project]
+name = "research-agent"
+version = "1.0.0"
+description = "An autonomous AI research agent built with FastAPI and the OpenAI Responses API, using Clean Architecture."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Research Agent Contributors" }]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
