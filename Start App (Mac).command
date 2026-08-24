@@ -5,9 +5,9 @@
 set -u
 cd "$(dirname "$0")"
 
-echo "=============================================="
-echo "  Research Agent - macOS Launcher"
-echo "=============================================="
+echo "============================================================="
+echo "  Research Agent - macOS Launcher (Was made by Oleh Datsyk)"
+echo "============================================================="
 echo
 
 fail() {

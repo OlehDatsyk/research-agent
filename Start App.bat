@@ -3,9 +3,9 @@ setlocal EnableDelayedExpansion
 title Research Agent - Launcher
 cd /d "%~dp0"
 
-echo ==============================================
-echo   Research Agent - Windows Launcher
-echo ==============================================
+echo ===============================================================
+echo   Research Agent - Windows Launcher (Was made by Oleh Datsyk)
+echo ===============================================================
 echo.
 
 REM --- 1. Check Python is installed ---
