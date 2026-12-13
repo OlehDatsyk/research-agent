@@ -1,5 +1,9 @@
 # Research Agent
 
+> **Live demo:** [research-agent-yqto.onrender.com](https://research-agent-yqto.onrender.com) · **Repository:** [OlehDatsyk/research-agent](https://github.com/OlehDatsyk/research-agent)
+>
+> Hosted on Render's free plan, so the first visit after a quiet spell can take up to a minute while the service wakes up.
+
 An autonomous AI research agent built with **FastAPI**, **Pydantic v2**, and the **OpenAI Responses API**, structured with **Clean Architecture**.
 
 > New to Python, VS Code, or APIs? Skip straight to **[INSTRUCTION.md](INSTRUCTION.md)** for a complete zero-to-running walkthrough.
