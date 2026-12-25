@@ -88,6 +88,7 @@ pytest
 ```
 
 Tests fully mock the OpenAI client - no API key or network access is required to run them.
+GitHub Actions runs them on every push to `main` and every pull request.
 
 ## Configuration
 
