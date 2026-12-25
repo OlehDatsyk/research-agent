@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import io
 
-from pypdf import PdfReader
+from pypdf import PasswordType, PdfReader
 from pypdf.errors import PdfReadError
 
 from research_agent.domain.exceptions import InvalidDocumentError
@@ -27,9 +27,12 @@ def extract_text_from_pdf(file_bytes: bytes, *, max_pages: int = MAX_PAGES) -> s
 
     if reader.is_encrypted:
         try:
-            reader.decrypt("")
+            result = reader.decrypt("")
         except Exception as exc:  # noqa: BLE001 - pypdf raises varied errors
             raise InvalidDocumentError("PDF is encrypted and could not be decrypted.") from exc
+        # A wrong password is reported by the return value, not an exception.
+        if result == PasswordType.NOT_DECRYPTED:
+            raise InvalidDocumentError("PDF is encrypted and could not be decrypted.")
 
     pages_text: list[str] = []
     for index, page in enumerate(reader.pages):
